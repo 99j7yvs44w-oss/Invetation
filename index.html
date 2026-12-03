@@ -46,10 +46,6 @@
         <label class="q">Какие салаты хочешь? (можно несколько)</label>
         <label class="opt"><input type="checkbox" name="salad" value="Оливье">Оливье</label>
         <label class="opt"><input type="checkbox" name="salad" value="Крабовый">Крабовый</label>
-        <label class="opt"><input type="checkbox" name="salad" value="Цезарь">Цезарь</label>
-        <label class="opt"><input type="checkbox" name="salad" value="Греческий">Греческий</label>
-        <label class="opt"><input type="checkbox" name="salad" value="Мимоза">Мимоза</label>
-        <label class="opt"><input type="checkbox" name="salad" value="Винегрет">Винегрет</label>
         <label class="opt"><input type="checkbox" name="salad" value="Свежий овощной салат">Свежий овощной салат</label>
         <label class="opt"><input type="checkbox" name="salad" value="Селёдка под шубой">Селёдка под шубой</label>
         <label class="opt"><input type="checkbox" name="salad" value="Корейские салаты" id="korean">Корейские салаты</label>
@@ -125,7 +121,7 @@
 
     var btn = document.getElementById('btn');
     btn.disabled = true; btn.textContent = 'Отправляю...';
-    fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', {
+    fetch('https://api.telegram.org/bot' + TOKEN + /sendMessage', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: CHAT_ID, text: text })
